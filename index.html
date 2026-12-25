@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f8e9e7">
+<title>Наша история — для Саши</title>
+<style>
+:root{--ink:#493638;--muted:#987c7c;--rose:#c87983;--paper:#fffaf7;--pink:#f5dfe0;--line:#ead1d0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(180deg,#f8e9e7 0%,#fffaf7 42%,#f7e9e4 100%);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+button{font:inherit}.wrap{max-width:760px;margin:auto;padding:0 20px}
+.hero{min-height:92svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 20px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#d99da3;opacity:.28;font-size:170px}.hero:before{left:-35px;top:7%}.hero:after{right:-35px;bottom:4%;font-size:130px}
+.kicker{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--rose)}
+h1{font-size:clamp(48px,12vw,86px);font-weight:normal;line-height:.98;margin:22px 0;color:#754d53}
+.hero p{font-size:18px;line-height:1.7;color:var(--muted);max-width:440px;margin:20px auto 28px}
+.primary{border:0;border-radius:999px;background:#a95f6b;color:white;padding:15px 25px;box-shadow:0 9px 24px #a95f6b33;cursor:pointer}
+.heart{color:#bd7180}.section{padding:62px 0}.eyebrow{text-align:center;color:var(--rose);font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+h2{text-align:center;font-size:clamp(30px,7vw,43px);font-weight:normal;margin:12px 0 16px;color:#754d53}
+.intro{text-align:center;max-width:540px;margin:0 auto;color:#886f70;font-size:17px;line-height:1.8}
+.timeline{position:relative;margin:42px auto 0;max-width:590px}.timeline:before{content:"";position:absolute;left:15px;top:10px;bottom:10px;width:1px;background:var(--line)}
+.event{position:relative;padding:0 0 34px 48px}.event:before{content:"♡";position:absolute;left:4px;top:0;background:#fff7f4;color:#bd7180;font-size:22px}
+.event h3{font-size:23px;font-weight:normal;margin:0 0 8px;color:#81545b}.event p{font-size:16px;line-height:1.75;color:#8b7474;margin:0}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:30px}
+.photo{margin:0;background:white;padding:8px 8px 13px;box-shadow:0 8px 25px #704d4d12;border-radius:4px;transform:rotate(var(--tilt,0deg));transition:transform .25s}
+.photo:nth-child(odd){--tilt:-1.3deg}.photo:nth-child(even){--tilt:1.2deg}.photo img{width:100%;height:230px;object-fit:cover;display:block;border-radius:2px;cursor:pointer}.photo figcaption{text-align:center;padding-top:10px;font-size:14px;color:#9b777b}
+.note{background:#fffaf7;border:1px solid #f0dddd;border-radius:22px;padding:30px 24px;box-shadow:0 12px 35px #704d4d0d;margin-top:28px}
+.note p{font-size:18px;line-height:1.9;margin:0;color:#755e60}
+.final{text-align:center;padding:75px 0 95px}.final .big{font-size:55px;color:#bd7180}.final p{font-size:19px;line-height:1.8;color:#886f70;max-width:480px;margin:14px auto}
+footer{text-align:center;padding:22px;color:#b18e91;font:12px Arial,sans-serif;letter-spacing:1px}
+.lightbox{position:fixed;inset:0;background:#24191beF;display:none;align-items:center;justify-content:center;padding:18px;z-index:5}.lightbox.open{display:flex}.lightbox img{max-width:100%;max-height:88svh;object-fit:contain;border-radius:8px}.close{position:absolute;right:18px;top:18px;border:0;background:#fff;color:#543b40;border-radius:50%;width:42px;height:42px;font-size:24px}
+@media(min-width:620px){.photo img{height:310px}.gallery{gap:20px}.wrap{padding:0 28px}}
+@media(max-width:390px){.photo img{height:185px}.wrap{padding:0 16px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div>
+    <div class="kicker">маленькая история о нас</div>
+    <h1>Саша,<br>это <span class="heart">наша</span><br>история</h1>
+    <p>Я собрал здесь несколько наших моментов, чтобы ты могла возвращаться к ним, когда захочешь.</p>
+    <button class="primary" onclick="document.getElementById('begin').scrollIntoView({behavior:'smooth'})">Открыть нашу историю ♡</button>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="section" id="begin">
+  <div class="eyebrow">глава первая</div>
+  <h2>С чего всё началось</h2>
+  <p class="intro">Когда-то мы встретились в «Некто Ми». Тогда я ещё не знал, сколько всего хорошего впереди. А теперь я очень рад, что однажды наши пути пересеклись.</p>
+  <div class="timeline">
+    <article class="event"><h3>Первое знакомство</h3><p>С того самого места начались наши разговоры, которые мне до сих пор хочется вспоминать.</p></article>
+    <article class="event"><h3>Наши встречи</h3><p>Прогулки, разговоры и время рядом. Я часто прокручиваю эти моменты в голове и очень по ним скучаю.</p></article>
+    <article class="event"><h3>И наша история продолжается</h3><p>Впереди ещё столько встреч, объятий, смешных моментов и воспоминаний, которые мы создадим вместе.</p></article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="eyebrow">глава вторая</div>
+  <h2>Моменты, которые я храню</h2>
+  <p class="intro">Каждая фотография — маленькое напоминание о том, как мне хорошо рядом с тобой. Нажми на любую, чтобы рассмотреть её поближе.</p>
+  <div class="gallery">
+    <figure class="photo"><img src="photos/first-selfie.jpeg" alt="Наше смешное селфи"><figcaption>Мы и наши смешные лица ♡</figcaption></figure>
+    <figure class="photo"><img src="photos/tulip-walk.jpeg" alt="Прогулка среди тюльпанов"><figcaption>Прогулка и весна</figcaption></figure>
+    <figure class="photo"><img src="photos/cozy-moment.jpeg" alt="Уютный момент вместе"><figcaption>Моменты рядом</figcaption></figure>
+    <figure class="photo"><img src="photos/bench-together.jpeg" alt="Мы вместе на скамейке"><figcaption>Просто мы</figcaption></figure>
+    <figure class="photo" style="grid-column:1/-1;max-width:460px;width:100%;justify-self:center"><img src="photos/little-kiss.jpeg" alt="Нежное фото вместе" style="height:300px"><figcaption>И ещё одно любимое фото ♡</figcaption></figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="eyebrow">глава третья</div>
+  <h2>Несколько слов для тебя</h2>
+  <div class="note">
+    <p>Моя любимая Саша, я очень рад, что встретил именно тебя. Спасибо тебе за все наши разговоры, встречи, улыбки и моменты, которые стали такими дорогими. Я очень по тебе скучаю и хочу поскорее приехать, крепко обнять тебя и снова провести время вместе. Ты невероятно дорога мне. Я люблю тебя и хочу, чтобы впереди у нас было ещё очень много счастливых страниц. ❤️</p>
+  </div>
+</section>
+
+<section class="final">
+  <div class="big">♡</div>
+  <h2>Это ещё не конец</h2>
+  <p>Это только несколько страниц нашей истории. Самые красивые моменты, я верю, у нас ещё впереди.</p>
+  <p style="color:#a95f6b">Люблю тебя, Саша. Всегда твой. ♡</p>
+</section>
+</main>
+<footer>СОЗДАНО С ЛЮБОВЬЮ · ДЛЯ САШИ</footer>
+<div class="lightbox" id="lightbox" onclick="closePhoto()"><button class="close" aria-label="Закрыть" onclick="closePhoto()">×</button><img id="largePhoto" alt="Фото поближе"></div>
+<script>
+document.querySelectorAll('.photo img').forEach(img=>img.addEventListener('click',()=>{document.getElementById('largePhoto').src=img.src;document.getElementById('lightbox').classList.add('open')}));
+function closePhoto(){document.getElementById('lightbox').classList.remove('open')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePhoto()});
+</script>
+</body></html>
